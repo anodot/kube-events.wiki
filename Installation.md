@@ -2,6 +2,8 @@
 
 Application is used to send [Events](#https://support.anodot.com/hc/en-us/sections/202245305-Events) from Kubernetes cluster to Anodot system.
 
+# Supported kubernetes versions
+< `v1.16`
 
 # Supported Kubernetes objects types for generating events:
 * `deployment` (image changes, replica number changes)
